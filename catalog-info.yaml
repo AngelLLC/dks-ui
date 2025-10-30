@@ -25,3 +25,5 @@ spec:
   system: dojo
   owner: practice-dojo
   lifecycle: production
+  dependsOn:
+    - component:default/dks-api
